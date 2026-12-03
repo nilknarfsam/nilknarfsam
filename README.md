@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&height=45&lines=Franklin+Carvalho;Do+hardware+ao+app;Transformando+necessidades+reais+em+software" alt="Franklin Carvalho: do hardware ao app, transformando necessidades reais em software" />
+<h1>Franklin Carvalho</h1>
 
-<p>Técnico em testes de hardware (ICT/FCT) · Desenvolvedor solo · Estudante de ADS · Manaus, AM 🌴</p>
+<p>Testes de hardware, automação e desenvolvimento de software · Manaus, AM</p>
 
 <a href="https://samfieldsoak.com.br"><img src="https://img.shields.io/badge/Site-samfieldsoak.com.br-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site" /></a>
 <a href="https://www.linkedin.com/in/franklin-carvalho-45032a164"><img src="https://img.shields.io/badge/LinkedIn-Franklin_Carvalho-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -12,44 +12,43 @@
 
 ---
 
-## 👋 Sobre mim
+## Sobre mim
 
-- 🔧 Trabalho com testes de placas eletrônicas (ICT/FCT) e automação industrial na Zona Franca de Manaus
-- 📱 Crio apps que resolvem problemas reais, da ideia à publicação
-- 🎓 Curso Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul (2026–2027)
-- 📟 Técnico em Eletrônica Digital pela Fucapi
-- 🎵 Crio música com IA, baseada na Bíblia, e sempre aviso que é feita com IA
+Trabalho com testes de placas eletrônicas na Zona Franca de Manaus, com foco em **ICT e FCT**. Desenvolvo ferramentas para simplificar tarefas do dia a dia, desde a automação de testes e rotinas técnicas até aplicativos para Windows, Android e web.
 
-## 🚀 Projetos
+Sou técnico em Eletrônica Digital pela Fucapi e curso **Análise e Desenvolvimento de Sistemas** na Universidade Cruzeiro do Sul. No meu site, compartilho projetos, escrevo sobre tecnologia e publico música cristã criada com IA.
 
-| Projeto | O que faz | Feito com | Demo |
-|---|---|---|---|
-| [**CortexFlow**](https://github.com/nilknarfsam/cortexflow) | Transcreve áudio, vídeo, PDF e imagens para alimentar IAs, 100% offline | C# / .NET 9 | — |
-| [**AuraTime**](https://github.com/nilknarfsam/auratime) | App de controle de jornada e saldo de horas | Flutter | — |
-| **Rô Precifica** _(privado)_ | Precificação e receitas para confeitaria | Flutter | — |
-| [**Disk Cleaner**](https://github.com/nilknarfsam/disk_cleaner) | Limpa e formata HD/SSD USB no Windows | C# | — |
-| [**samfieldsoak.com.br**](https://github.com/nilknarfsam/site-samfieldsoak) | Meu site pessoal: fé, música e tecnologia | JavaScript | [site no ar](https://samfieldsoak.com.br) |
+## Projetos
 
-### 🎓 Da faculdade
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [**Sentinela**](https://github.com/nilknarfsam/sentinela) | Painel gratuito e de código aberto para acompanhar o Microsoft Defender, fazer varreduras e entender o desempenho do PC. [Página e download](https://samfieldsoak.com.br/#/sentinela) | C# · .NET · WPF |
+| [**CortexFlow**](https://github.com/nilknarfsam/cortexflow) | Transcreve áudio e vídeo e extrai conteúdo de documentos e imagens para pesquisa e uso com IA. O processamento é local. | C# · .NET |
+| [**AuraTime**](https://github.com/nilknarfsam/auratime) | Registra a jornada, acompanha o saldo de horas e exporta relatórios em PDF. | Flutter · Dart |
+| [**Lydo**](https://github.com/nilknarfsam/Lydo_PDF) | Leitor e editor de PDF para Android. Retoma a leitura de onde você parou e permite anotar e organizar páginas. | Flutter · Dart |
+| [**Toca no PC**](https://github.com/nilknarfsam/toca-no-pc) | Recebe no Windows o áudio do celular por Bluetooth. Você pode gravar esse áudio no Audacity ou no REAPER. | C# · .NET |
+| [**Disk Cleaner**](https://github.com/nilknarfsam/disk_cleaner) | Utilitário para limpar ou formatar unidades USB no Windows. | C# · .NET · WPF |
+| [**samfieldsoak.com.br**](https://github.com/nilknarfsam/site-samfieldsoak) | Meu site sobre fé, música e tecnologia, com busca no navegador e player próprio. [Visitar site](https://samfieldsoak.com.br) | HTML · CSS · JavaScript |
+| **Rô Precifica** *(projeto privado)* | Ferramenta para calcular custos e preços de venda e organizar receitas de confeitaria. | Flutter · Dart |
 
-| Projeto | O que faz | Feito com | Demo |
-|---|---|---|---|
-| [**Instituto Mãos que Semeiam**](https://github.com/nilknarfsam/ong-maos-que-semeiam) | Site de uma ONG fictícia: SPA em JavaScript puro, Design System, formulário com validação acessível e HTML validado no W3C | HTML · CSS · JavaScript | [site no ar](https://nilknarfsam.github.io/ong-maos-que-semeiam/) |
+### Projeto acadêmico
 
-## 🛠️ Tecnologias
+[**Instituto Mãos que Semeiam**](https://github.com/nilknarfsam/ong-maos-que-semeiam) é um site para uma ONG fictícia que desenvolvi no curso de ADS. O projeto inclui navegação em JavaScript puro, um guia de componentes e um formulário com validação acessível. [Abrir demonstração](https://nilknarfsam.github.io/ong-maos-que-semeiam/)
+
+## Tecnologias
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,python,cs,dotnet,c,arduino,js,html,css,postgres,firebase,git,github,vscode&perline=8" alt="Flutter, Dart, Python, C#, .NET, C, Arduino, JavaScript, HTML, CSS, PostgreSQL, Firebase, Git, GitHub, VS Code" />
 </p>
 
-## 🎵 Música feita com IA
+## Música cristã criada com IA
 
-Canções baseadas nos Salmos e em outros livros da Bíblia, criadas com inteligência artificial, e eu sempre digo isso.
+Crio canções com IA a partir dos Salmos e de outros livros da Bíblia, incluindo a série **Tratado de Romanos**. [Ouvir no meu site](https://samfieldsoak.com.br/#/ouvir)
 
 <a href="https://open.spotify.com/artist/3GPXN15BS5UPhtmy94hwsR"><img src="https://img.shields.io/badge/Spotify-Ouvir-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Ouvir no Spotify" /></a>
 <a href="https://music.youtube.com/@franklincarvalho-oficial"><img src="https://img.shields.io/badge/YouTube_Music-Ouvir-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="Ouvir no YouTube Music" /></a>
 
-## 📊 Atividade
+## Atividade no GitHub
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nilknarfsam&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
